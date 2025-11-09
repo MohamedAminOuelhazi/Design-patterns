@@ -15,14 +15,25 @@ public class Enemy extends Entity {
         this.shootTimer = 0;
     }
 
-    public void update() {
+    private double moveSpeed = 50.0; // pixels per second
+    private boolean alive = true;
+
+    public void update(float delta) {
         shootTimer++;
+        y -= moveSpeed * delta; // Move down
     }
 
     public void render(SpriteBatch batch, Texture tex) {
-        batch.draw(tex, (float) x, (float) y, (float) width, (float) height);
+        if (alive) {
+            batch.draw(tex, (float) x, (float) y, (float) width, (float) height);
+        }
+    }
+
+    public boolean isAlive() {
+        return alive;
     }
 
     public void die() {
-        /* remove */ }
+        alive = false;
+    }
 }

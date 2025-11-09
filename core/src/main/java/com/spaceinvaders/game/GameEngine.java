@@ -62,7 +62,57 @@ public class GameEngine {
     }
 
     private void checkCollisions() {
-        // À implémenter
+        if (currentLevel == null)
+            return;
+
+        // Check projectile collisions with enemies
+        Iterator<Projectile> projIt = projectiles.iterator();
+        while (projIt.hasNext()) {
+            Projectile proj = projIt.next();
+
+            // Check collision with each enemy
+            for (Enemy enemy : currentLevel.getEnemies()) {
+                if (!enemy.isAlive())
+                    continue;
+
+                // Simple rectangle collision check
+                if (proj.getX() < enemy.getX() + enemy.getWidth() &&
+                        proj.getX() + proj.getWidth() > enemy.getX() &&
+                        proj.getY() < enemy.getY() + enemy.getHeight() &&
+                        proj.getY() + proj.getHeight() > enemy.getY()) {
+
+                    enemy.die();
+                    projIt.remove();
+                    break;
+                }
+            }
+        }
+
+        // Check enemies reaching bottom or player
+        for (Enemy enemy : currentLevel.getEnemies()) {
+            if (!enemy.isAlive())
+                continue;
+
+            // Enemy reaches bottom
+            if (enemy.getY() <= 0) {
+                // Instant death and show Game Over
+                player.kill();
+                game.setScreen(new com.spaceinvaders.screens.GameOverScreen(game, this));
+                break;
+            }
+
+            // Enemy collides with player
+            if (enemy.getX() < player.getX() + player.getWidth() &&
+                    enemy.getX() + enemy.getWidth() > player.getX() &&
+                    enemy.getY() < player.getY() + player.getHeight() &&
+                    enemy.getY() + enemy.getHeight() > player.getY()) {
+
+                // Instant death and show Game Over
+                player.kill();
+                game.setScreen(new com.spaceinvaders.screens.GameOverScreen(game, this));
+                break;
+            }
+        }
     }
 
     // Getters & Setters

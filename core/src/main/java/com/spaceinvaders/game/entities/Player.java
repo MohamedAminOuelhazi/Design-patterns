@@ -44,4 +44,15 @@ public class Player extends Entity {
     public boolean isAlive() {
         return lives > 0;
     }
+
+    public void die() {
+        lives--;
+    }
+
+    /**
+     * Instant kill the player (used when an enemy reaches the player).
+     */
+    public void kill() {
+        lives = 0;
+    }
 }

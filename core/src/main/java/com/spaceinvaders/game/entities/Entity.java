@@ -20,4 +20,20 @@ public abstract class Entity {
     public boolean collidesWith(Entity other) {
         return getBounds().overlaps(other.getBounds());
     }
+
+    public double getX() {
+        return x;
+    }
+
+    public double getY() {
+        return y;
+    }
+
+    public double getWidth() {
+        return width;
+    }
+
+    public double getHeight() {
+        return height;
+    }
 }

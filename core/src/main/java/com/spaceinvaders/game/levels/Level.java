@@ -3,6 +3,7 @@ package com.spaceinvaders.game.levels;
 import com.badlogic.gdx.graphics.g2d.SpriteBatch;
 import com.badlogic.gdx.graphics.Texture;
 import com.spaceinvaders.game.GameEngine;
+import com.spaceinvaders.game.entities.Enemy;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -29,5 +30,14 @@ public class Level implements GameLevel {
     @Override
     public void remove(GameLevel child) {
         children.remove(child);
+    }
+
+    @Override
+    public List<Enemy> getEnemies() {
+        List<Enemy> allEnemies = new ArrayList<>();
+        for (GameLevel child : children) {
+            allEnemies.addAll(child.getEnemies());
+        }
+        return allEnemies;
     }
 }

@@ -51,7 +51,10 @@ public class GameScreen extends AbstractScreen {
         Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
 
         engine.update(delta);
+
+        batch.begin();
         engine.render(batch, playerTex, enemyTex, bulletTex, laserTex);
+        batch.end();
 
         if (Gdx.input.isKeyJustPressed(Input.Keys.ESCAPE)) {
             engine.changeState(new com.spaceinvaders.states.PauseState(engine));

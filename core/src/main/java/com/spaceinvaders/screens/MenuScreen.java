@@ -83,7 +83,7 @@ public class MenuScreen extends AbstractScreen {
 
     @Override
     public void show() {
-        // nothing special to do; input processor already set in AbstractScreen
+        Gdx.input.setInputProcessor(stage);
     }
 
     @Override
