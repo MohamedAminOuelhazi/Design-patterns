@@ -57,7 +57,10 @@ public class GameEngine {
             Projectile p = it.next();
             p.update(delta);
             if (p.getY() > 600 || p.getY() < 0)
-                it.remove();
+                {
+                    com.spaceinvaders.util.GameLog.entityDestroyed("Projectile", String.format("out_of_bounds owner=%s x=%.1f y=%.1f", p.getOwner(), p.getX(), p.getY()));
+                    it.remove();
+                }
         }
     }
 
@@ -81,7 +84,9 @@ public class GameEngine {
                         proj.getY() < enemy.getY() + enemy.getHeight() &&
                         proj.getY() + proj.getHeight() > enemy.getY()) {
 
+                    com.spaceinvaders.util.GameLog.collision(String.format("Projectile(owner=%s) hit Enemy(type=%s) at x=%.1f y=%.1f", proj.getOwner(), enemy.getType(), enemy.getX(), enemy.getY()));
                     enemy.die();
+                    com.spaceinvaders.util.GameLog.entityDestroyed("Projectile", String.format("hit target type=%s x=%.1f y=%.1f", enemy.getType(), proj.getX(), proj.getY()));
                     projIt.remove();
                     break;
                 }
@@ -97,6 +102,8 @@ public class GameEngine {
             if (enemy.getY() <= 0) {
                 // Instant death and show Game Over
                 player.kill();
+                com.spaceinvaders.util.GameLog.stateChange("Game", "PLAYING", "GAME_OVER");
+                com.spaceinvaders.util.GameLog.event("Game over - enemy reached bottom");
                 game.setScreen(new com.spaceinvaders.screens.GameOverScreen(game, this));
                 break;
             }
@@ -109,6 +116,8 @@ public class GameEngine {
 
                 // Instant death and show Game Over
                 player.kill();
+                com.spaceinvaders.util.GameLog.stateChange("Game", "PLAYING", "GAME_OVER");
+                com.spaceinvaders.util.GameLog.event("Game over - enemy collided with player");
                 game.setScreen(new com.spaceinvaders.screens.GameOverScreen(game, this));
                 break;
             }
@@ -117,6 +126,9 @@ public class GameEngine {
 
     // Getters & Setters
     public void changeState(GameState state) {
+        String from = (currentState == null) ? "NONE" : currentState.getClass().getSimpleName().replace("State", "").toUpperCase();
+        String to = (state == null) ? "NONE" : state.getClass().getSimpleName().replace("State", "").toUpperCase();
+        com.spaceinvaders.util.GameLog.stateChange("Game", from, to);
         this.currentState = state;
     }
 

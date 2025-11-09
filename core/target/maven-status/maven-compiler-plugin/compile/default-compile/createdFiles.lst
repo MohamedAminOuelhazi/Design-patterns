@@ -5,6 +5,7 @@ com\spaceinvaders\screens\GameOverScreen$2.class
 com\spaceinvaders\game\entities\Player.class
 com\spaceinvaders\game\entities\Projectile.class
 com\spaceinvaders\game\weapons\BasicGun.class
+com\spaceinvaders\util\GameLog$1.class
 com\spaceinvaders\input\InputManager.class
 com\spaceinvaders\game\weapons\DoubleGun.class
 com\spaceinvaders\screens\PauseScreen$2.class
@@ -22,6 +23,7 @@ com\spaceinvaders\screens\PauseScreen.class
 com\spaceinvaders\states\MenuState.class
 com\spaceinvaders\game\factory\PlayerProjectileFactory.class
 com\spaceinvaders\screens\PauseScreen$1.class
+com\spaceinvaders\util\GameLog.class
 com\spaceinvaders\game\entities\Enemy.class
 com\spaceinvaders\screens\GameOverScreen$1.class
 com\spaceinvaders\states\PauseState.class

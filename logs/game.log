@@ -1,0 +1,546 @@
+[2025-11-09 14:49:18] [INFO] Game started
+[2025-11-09 14:49:22] [STATE] Game: NONE-> PLAYING
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=100.0 y=500.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=160.0 y=500.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=220.0 y=500.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=280.0 y=500.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=340.0 y=500.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=400.0 y=500.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=460.0 y=500.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=520.0 y=500.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=580.0 y=500.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=640.0 y=500.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=100.0 y=420.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=160.0 y=420.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=220.0 y=420.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=280.0 y=420.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=340.0 y=420.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=400.0 y=420.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=460.0 y=420.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=520.0 y=420.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=580.0 y=420.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=640.0 y=420.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=100.0 y=340.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=160.0 y=340.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=220.0 y=340.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=280.0 y=340.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=340.0 y=340.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=400.0 y=340.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=460.0 y=340.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=520.0 y=340.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=580.0 y=340.0
+[2025-11-09 14:49:22] [INFO] Created Enemy: type=basic x=640.0 y=340.0
+[2025-11-09 14:49:22] [DECORATOR] LaserGun applied to Player
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:23] [INFO] Collision: Projectile(owner=player) hit Enemy(type=basic) at x=400.0 y=272.6
+[2025-11-09 14:49:23] [INFO] Destroyed Enemy: type=basic x=400.0 y=272.6
+[2025-11-09 14:49:23] [INFO] Destroyed Projectile: hit target type=basic x=410.0 y=260.1
+[2025-11-09 14:49:23] [INFO] Collision: Projectile(owner=player) hit Enemy(type=basic) at x=400.0 y=345.3
+[2025-11-09 14:49:23] [INFO] Destroyed Enemy: type=basic x=400.0 y=345.3
+[2025-11-09 14:49:23] [INFO] Destroyed Projectile: hit target type=basic x=430.0 y=333.2
+[2025-11-09 14:49:24] [INFO] Collision: Projectile(owner=player) hit Enemy(type=basic) at x=400.0 y=417.9
+[2025-11-09 14:49:24] [INFO] Destroyed Enemy: type=basic x=400.0 y=417.9
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: hit target type=basic x=410.0 y=402.8
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=603.2
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.3
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.3
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.6
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.6
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.4
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.4
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=603.6
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=603.6
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.8
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.8
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Basic x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=410.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Created Projectile: Laser x=430.0 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=603.9
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=603.9
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=601.6
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=601.6
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=603.5
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=603.5
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.3
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.3
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.1
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.1
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.3
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.3
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.5
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.5
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.4
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.4
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.4
+[2025-11-09 14:49:24] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.4
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=602.7
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=602.7
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=603.0
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=603.0
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.6
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.6
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=603.0
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=603.0
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.2
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.2
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.3
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.3
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.6
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.6
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.4
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.4
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.4
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.4
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.8
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.8
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.5
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.5
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=602.7
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=602.7
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=602.0
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=602.0
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=602.8
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=602.8
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=603.1
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=603.1
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.1
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.1
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=602.1
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=602.1
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.4
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.4
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.4
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.4
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=600.3
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=600.3
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=601.7
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=601.7
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=601.6
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=601.6
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=602.5
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=602.5
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=601.2
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=601.2
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=601.7
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=601.7
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=601.3
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=601.3
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=601.2
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=601.2
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=601.1
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=601.1
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=601.3
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=601.3
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=601.8
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=601.8
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=410.0 y=604.1
+[2025-11-09 14:49:25] [INFO] Destroyed Projectile: out_of_bounds owner=player x=430.0 y=604.1
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Collision: Projectile(owner=player) hit Enemy(type=basic) at x=280.0 y=142.4
+[2025-11-09 14:49:26] [INFO] Destroyed Enemy: type=basic x=280.0 y=142.4
+[2025-11-09 14:49:26] [INFO] Destroyed Projectile: hit target type=basic x=318.2 y=128.5
+[2025-11-09 14:49:26] [INFO] Collision: Projectile(owner=player) hit Enemy(type=basic) at x=340.0 y=142.4
+[2025-11-09 14:49:26] [INFO] Destroyed Enemy: type=basic x=340.0 y=142.4
+[2025-11-09 14:49:26] [INFO] Destroyed Projectile: hit target type=basic x=338.2 y=128.5
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Collision: Projectile(owner=player) hit Enemy(type=basic) at x=280.0 y=214.8
+[2025-11-09 14:49:26] [INFO] Destroyed Enemy: type=basic x=280.0 y=214.8
+[2025-11-09 14:49:26] [INFO] Destroyed Projectile: hit target type=basic x=318.2 y=201.1
+[2025-11-09 14:49:26] [INFO] Collision: Projectile(owner=player) hit Enemy(type=basic) at x=340.0 y=214.8
+[2025-11-09 14:49:26] [INFO] Destroyed Enemy: type=basic x=340.0 y=214.8
+[2025-11-09 14:49:26] [INFO] Destroyed Projectile: hit target type=basic x=338.2 y=201.1
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Basic x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=318.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Created Projectile: Laser x=338.2 y=90.0 vx=0.0 vy=500.0
+[2025-11-09 14:49:26] [INFO] Collision: Projectile(owner=player) hit Enemy(type=basic) at x=280.0 y=287.1
+[2025-11-09 14:49:26] [INFO] Destroyed Enemy: type=basic x=280.0 y=287.1
+[2025-11-09 14:49:26] [INFO] Destroyed Projectile: hit target type=basic x=318.2 y=274.0
+[2025-11-09 14:49:26] [INFO] Collision: Projectile(owner=player) hit Enemy(type=basic) at x=340.0 y=287.1
+[2025-11-09 14:49:26] [INFO] Destroyed Enemy: type=basic x=340.0 y=287.1
+[2025-11-09 14:49:26] [INFO] Destroyed Projectile: hit target type=basic x=338.2 y=274.0
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=600.9
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=600.9
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=601.0
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=601.0
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=600.3
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=600.3
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=601.1
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=601.1
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=603.1
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=603.1
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=603.6
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=603.6
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=600.1
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=600.1
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=600.3
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=600.3
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=600.1
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=600.1
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=600.1
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=600.1
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=600.9
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=600.9
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=600.0
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=600.0
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=600.2
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=600.2
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=603.1
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=603.1
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=603.5
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=603.5
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=600.4
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=600.4
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=600.2
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=600.2
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=600.5
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=600.5
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=601.4
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=601.4
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=602.2
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=602.2
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=601.4
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=601.4
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=602.4
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=602.4
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=601.0
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=601.0
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=601.4
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=601.4
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=600.7
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=600.7
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=600.6
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=600.6
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=600.6
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=600.6
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=600.5
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=600.5
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=600.5
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=600.5
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=600.1
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=600.1
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=600.2
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=600.2
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=318.2 y=603.3
+[2025-11-09 14:49:27] [INFO] Destroyed Projectile: out_of_bounds owner=player x=338.2 y=603.3
+[2025-11-09 14:49:28] [STATE] Game: PLAYING-> GAME_OVER
+[2025-11-09 14:49:28] [INFO] Game over - enemy collided with player
+[2025-11-09 14:49:31] [STATE] Game: PLAYING-> MENU

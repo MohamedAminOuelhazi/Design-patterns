@@ -39,6 +39,12 @@ public class Player extends Entity {
 
     public void setWeapon(weapon w) {
         this.weapon = w;
+        if (w != null) {
+            String name = w.getClass().getSimpleName();
+            com.spaceinvaders.util.GameLog.decoratorApplied(name, "Player", null);
+        } else {
+            com.spaceinvaders.util.GameLog.decoratorRemoved("Weapon", "Player");
+        }
     }
 
     public boolean isAlive() {

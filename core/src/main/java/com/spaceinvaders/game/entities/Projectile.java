@@ -44,4 +44,8 @@ public abstract class Projectile extends Entity {
     public double getVy() {
         return vy;
     }
+
+    public String getOwner() {
+        return owner;
+    }
 }

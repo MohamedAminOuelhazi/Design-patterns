@@ -13,6 +13,7 @@ public class Enemy extends Entity {
         this.type = type;
         this.damage = 10;
         this.shootTimer = 0;
+        com.spaceinvaders.util.GameLog.entityCreated("Enemy", String.format("type=%s x=%.1f y=%.1f", type, x, y));
     }
 
     private double moveSpeed = 50.0; // pixels per second
@@ -33,7 +34,14 @@ public class Enemy extends Entity {
         return alive;
     }
 
+    public String getType() {
+        return type;
+    }
+
     public void die() {
-        alive = false;
+        if (alive) {
+            alive = false;
+            com.spaceinvaders.util.GameLog.entityDestroyed("Enemy", String.format("type=%s x=%.1f y=%.1f", type, x, y));
+        }
     }
 }
